@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+     font-family: "Oswald", sans-serif;
+}
+
+/* ---------------- HEADER ---------------- */
+header {
+    background-color: white;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 99999;
+}
+
+.logo {
+    max-height: 60px;
+    object-fit: contain;
+    margin-left: 100px;
+}
+
+/* ---------------- BG-PD SECTION ---------------- */
+
+.bg-pd {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    padding: 20px;
+    overflow: hidden;
+
+    /* Main background image */
+    background-image: url('img/bg-pd.jpg');
+    background-size: cover;
+    background-position: center;
+
+    /* Dark overlay */
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: overlay;
+
+    color: white;
+}
+
+.writer {
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 100px;
+    line-height: 100px;
+}
+
+.best-sale {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.txt {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 50px;
+}
+
+/* ---------------- CARDS ---------------- */
+
+.cards {
+    background-image: url(img/bg-card.jpg);
+    transition: 0.3s ease;
+}
+
+.cards:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.img-food {
+    width: 400px;
+    padding-right: 80px;
+}
+
+/* ---------------- NEW SECTION ---------------- */
+
+.new {
+    background: linear-gradient(180deg, rgba(255, 207, 51, 1) 39%, rgba(255, 119, 0, 1) 100%);
+    height: 80vh;
+}
+
+.kh-noodle {
+    border-radius: 20px;
+    width: 500px;
+    margin-top: 110px;
+    transition: 0.3s ease;
+}
+
+.kh-noodle:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.txt-new {
+    margin-top: 100px;
+    font-size: 60px;
+    color: white;
+}
+
+.paragrah {
+    font-size: 20px;
+}
+
+/* ---------------- ABOUT US SECTION ---------------- */
+
+.abt-us {
+    position: relative;
+    width: 100%;
+    height: 93vh;
+    padding: 20px;
+    overflow: hidden;
+
+    background-image: url('img/kitchen.webp');
+    background-size: cover;
+    background-position: center;
+
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode: overlay;
+
+    color: white;
+}
+
+.abts-us-txt {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+.chef {
+    width: 880px;
+}
+
+.txt-about-us {
+    margin-top: 100px;
+}
+
+/* ---------------- RATING SECTION ---------------- */
+
+.rating {
+    background-color: rgb(218, 218, 218);
+    margin-top: 60px;
+    padding: 100px;
+}
+
+.cus {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-left: 100px;
+}
+
+.txt-rating {
+    bottom: 20px;
+}
+
+.foodss {
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.cardsss {
+    height: 48vh;
+    transition: 0.3s ease;
+    border: 2px solid blue;
+}
+.cardsss:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.txtxtxt{
+    margin-top: 80px;
+}
+.arrow{
+    color: blue;
+    font-size: 50px;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.footer{
+    background-color: rgb(67, 67, 67);
+    height: 49vh;
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+hr{
+    border: 1px solid white;
+}
+.scroll {
+    flex-wrap: nowrap;    
+    overflow-x: auto;     
+    gap: 20px;            
+    padding-bottom: 10px; 
+}
+
+.scroll .col-3 {
+    flex: 0 0 auto;       
+    width: 20rem;        
+}
+.wood-bg{
+    background-color: blanchedalmond;
+    height: 1050vh;
+    background-size: cover;
+}
+.menu{
+    text-decoration: underline;
+}
+.image-card{
+    height: 50vh;
+    overflow: hidden;
+}
+.cambodia-food{
+    text-decoration: underline;
+}
